@@ -1,0 +1,6 @@
+talabalar = {"Ali": 85, "Vali": 92, "Zara": 95, "Kamol": 78, "Bek": 91}
+yuqori_baholilar = []
+for ism, baho in talabalar.items():
+    if baho > 90:
+        yuqori_baholilar.append(ism)
+print(yuqori_baholilar)

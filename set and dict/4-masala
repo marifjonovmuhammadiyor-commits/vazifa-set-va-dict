@@ -1,0 +1,6 @@
+matn = "salom dunyo"
+counts = {}
+for harf in matn:
+    if harf != " ": 
+        counts[harf] = counts.get(harf, 0) + 1
+print(counts)

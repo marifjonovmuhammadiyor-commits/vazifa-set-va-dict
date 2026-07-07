@@ -1,0 +1,3 @@
+baho = {"Ali": 85, "Vali": 92, "Zara": 78, "Kamol": 90}
+eng_katta = max(baho, key=baho.get)
+print("Eng katta baho olgan:", eng_katta)
